@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+requests
+numpy
+pydantic
+python-dotenv
+anthropic
+sentence-transformers
+torch

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# Data / embeddings
+sanatan_data/
+sanatan_data.zip
+vector_store.pkl
+*.pkl
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
